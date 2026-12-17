@@ -22,9 +22,13 @@ public class App {
     	Session session=factory.openSession();
     	Transaction tx=session.beginTransaction();
     	
-    	Employee e1=new Employee(103,"Virat",10000.0);
+    	Employee e1=new Employee(101,"John",20000.0);
+    	Employee e2=new Employee(102,"Ben",40000.0);
+    	Employee e3=new Employee(10,"Tom",60000.0);
     	
     	session.save(e1);
+    	session.save(e2);
+    	session.save(e3);
     	tx.commit();
     	
     	session.close();
